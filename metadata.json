@@ -1,0 +1,8 @@
+{
+  "name": "PassoFlow — Planejamento de Produção e Embarque",
+  "description": "Plataforma integrada para gestão de pedidos de produção de calçados (SAP S/4HANA), revisões técnicas, envio de XML para fábricas e planejamento de embarques internacionais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
